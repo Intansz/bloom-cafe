@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Home — Bloom Digital Café')
+@section('title', 'Home — Bloom Coffee & Place')
 
 @section('content')
 
@@ -52,24 +52,24 @@
 
                     <p
                         style="color:rgba(255,255,255,0.82);font-size:1rem;max-width:400px;margin-bottom:32px;line-height:1.7">
-                        Nikmati suasana hangat dengan kopi pilihan, ruang terbuka yang nyaman, dan momen kebersamaan tanpa batas.
+                        Nikmati suasana hangat dengan kopi pilihan, ruang terbuka yang nyaman, dan momen kebersamaan tanpa
+                        batas.
                     </p>
 
                     <div class="d-flex gap-3 flex-wrap">
                         <a href="{{ route('menu.index') }}" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">
                             Order Sekarang
                         </a>
-                        <a href="{{ route('menu.index') }}"
+                        <a href="{{ route('location') }}"
                             style="
                         display:inline-flex;align-items:center;
                         color:#fff;border:2px solid rgba(255,255,255,0.6);
                         border-radius:50px;padding:8px 24px;
                         font-weight:600;text-decoration:none;
-                        transition:all 0.2s;
-                    "
+                        transition:all 0.2s;"
                             onmouseover="this.style.background='rgba(255,255,255,0.15)'"
                             onmouseout="this.style.background='transparent'">
-                            Lihat Menu
+                            Kunjungi Kami
                         </a>
                     </div>
                 </div>
@@ -95,7 +95,7 @@
     </section>
 
     {{-- ABOUT SECTION --}}
-    <section class="section-pad" style="background:var(--bg-light,#f8f9fa)">
+    <section id="about" class="section-pad" style="background:var(--bg-light,#f8f9fa)">
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-md-6">

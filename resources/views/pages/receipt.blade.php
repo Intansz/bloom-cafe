@@ -46,8 +46,7 @@
                         Pesanan</h4>
                     @foreach ($order->items as $item)
                         <div class="order-item-row">
-                            <img src="{{ asset('images/' . ($item['image'] ?? 'placeholder.jpg')) }}"
-                                alt="{{ $item['name'] }}">
+                            <img src="{{ $item['image'] ?? asset('images/placeholder.jpg') }}" alt="{{ $item['name'] }}">
                             <div class="flex-grow-1">
                                 <div style="font-weight:600">{{ $item['name'] }}</div>
                                 @if (!empty($item['notes']))

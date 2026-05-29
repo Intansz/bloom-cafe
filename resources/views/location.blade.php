@@ -7,10 +7,10 @@
     {{-- ===== HERO SECTION ===== --}}
     <section class="location-hero py-5 text-center bg-white">
         <div class="container">
-            <p class="text-primary fw-semibold text-uppercase letter-spacing-2 mb-2">📍 Visit Us</p>
-            <h1 class="display-5 fw-bold text-dark mb-3">Find Our Café</h1>
+            <p class="text-primary fw-semibold text-uppercase letter-spacing-2 mb-2">Kunjungi Kami</p>
+            <h1 class="display-5 fw-bold text-dark mb-3">Temukan Bloom Café</h1>
             <p class="text-muted fs-5 mx-auto" style="max-width:520px;">
-                We'd love to see you in person. Come enjoy a cup of coffee in our cozy digital space.
+                Kami menantikan kunjungan Anda. Nikmati secangkir kopi dan suasana hangat bersama di ruang terbuka Bloom.
             </p>
         </div>
     </section>
@@ -37,17 +37,17 @@
                     <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
 
                         <div class="mb-4">
-                            <h5 class="fw-bold text-primary mb-1">📌 Address</h5>
+                            <h5 class="fw-bold text-primary mb-1">Alamat</h5>
                             <p class="text-muted mb-0">Jl. Jend A. Thalib No.86, Simpang IV Sipin, Telanaipura</p>
                             <p class="text-muted">Kec. Telanaipura, Kota Jambi</p>
                         </div>
 
                         <div class="mb-4">
-                            <h5 class="fw-bold text-primary mb-2">🕐 Opening Hours</h5>
+                            <h5 class="fw-bold text-primary mb-2">Jam Operasional</h5>
                             <table class="table table-sm table-borderless text-muted mb-0">
                                 <tbody>
                                     <tr>
-                                        <td class="ps-0 fw-semibold text-dark">Everyday</td>
+                                        <td class="ps-0 fw-semibold text-dark">Setiap Hari</td>
                                         <td>09:00 – 23:00</td>
                                     </tr>
                                 </tbody>
@@ -55,7 +55,7 @@
                         </div>
 
                         <div class="mb-4">
-                            <h5 class="fw-bold text-primary mb-2">📞 Contact</h5>
+                            <h5 class="fw-bold text-primary mb-2">Kontak</h5>
                             <p class="text-muted mb-1">
                                 <i class="bi bi-telephone-fill me-2 text-primary"></i>
                                 +62 812-3456-7890
@@ -67,7 +67,7 @@
                         </div>
 
                         <div>
-                            <h5 class="fw-bold text-primary mb-2">📸 Instagram</h5>
+                            <h5 class="fw-bold text-primary mb-2">Instagram</h5>
                             <a href="https://instagram.com/bloomcoffeeplace" target="_blank"
                                 class="d-inline-flex align-items-center gap-2 text-decoration-none text-primary fw-semibold instagram-link">
                                 <i class="bi bi-instagram fs-5"></i>
@@ -86,9 +86,9 @@
     <section class="py-5 bg-white">
         <div class="container">
             <div class="text-center mb-5">
-                <p class="text-primary fw-semibold text-uppercase letter-spacing-2 mb-2">📷 Moments</p>
-                <h2 class="fw-bold text-dark">Our Gallery</h2>
-                <p class="text-muted">A glimpse of the Bloom experience</p>
+                <p class="text-primary fw-semibold text-uppercase letter-spacing-2 mb-2">Momen</p>
+                <h2 class="fw-bold text-dark">Galeri Kami</h2>
+                <p class="text-muted">Sekilas suasana dan pengalaman di Bloom</p>
             </div>
 
             <div class="row g-3">

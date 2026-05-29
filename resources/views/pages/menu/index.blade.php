@@ -32,14 +32,6 @@
                             </a>
                         @endforeach
                     </div>
-
-                    <div class="promo-sidebar mt-3">
-                        <div class="promo-label">PROMO MINGGU INI</div>
-                        <p style="font-size:0.9rem;font-weight:700;margin:8px 0 4px">Diskon 20% untuk Menu Pastry!</p>
-                        <a href="{{ route('menu.index', ['category' => 'pastry']) }}"
-                            style="color:var(--primary);font-size:0.85rem;font-weight:600;text-decoration:none">Lihat
-                            Detail</a>
-                    </div>
                 </div>
 
                 {{-- Menu Grid --}}
@@ -75,7 +67,7 @@
                                             onclick="addToCart(
                                                 '{{ $menu->id }}','{{ addslashes($menu->name) }}',{{ $menu->price }},'{{ asset('images/menu/' . ($menu->image ?? 'placeholder.jpg')) }}'
                                             )">
-                                            🛒 Add to Cart
+                                            Tambah ke Keranjang
                                         </button>
                                     </div>
                                 </div>

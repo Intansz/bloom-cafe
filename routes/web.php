@@ -34,3 +34,6 @@ Route::get('/receipt/{orderId}', [ReceiptController::class, 'show'])->name('rece
 
 // Location
 Route::get('/location', [LocationController::class, 'index'])->name('location');
+
+// Career
+Route::view('/career', 'pages.career')->name('career');
